@@ -6,8 +6,7 @@ A high-performance Discord security bot that protects servers from nuking, spam 
 
 ## Credits
 
-- **Base Bot** — [satyansh_32](https://dsc.gg/ratiogg)
-- **Updated & Modified by** — AshfallStrix
+- **Base Bot** — [zvtxr4tnx._](https://dsc.gg/1492110213874974760)
 - **Support Server** — [discord.gg/infernumsecurity](https://discord.gg/infernumsecurity)
 
 ---
